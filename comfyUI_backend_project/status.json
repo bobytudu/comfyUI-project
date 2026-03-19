@@ -1,0 +1,27 @@
+{
+  "progress": {
+    "type": "progress",
+    "data": {
+      "value": 11,
+      "max": 20,
+      "prompt_id": "fd55a1bf-868a-4c72-bb27-8999da83203d",
+      "node": "3"
+    }
+  },
+  "task_completed": {
+    "type": "execution_success",
+    "data": {
+      "prompt_id": "fd55a1bf-868a-4c72-bb27-8999da83203d",
+      "timestamp": 1751898325944
+    }
+  },
+  "result": {
+    "type": "executed",
+    "data": {
+      "node": "9",
+      "display_node": "9",
+      "output": { "images": ["Array"] },
+      "prompt_id": "fd55a1bf-868a-4c72-bb27-8999da83203d"
+    }
+  }
+}

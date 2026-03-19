@@ -1,0 +1,50 @@
+{
+  "15": {
+    "inputs": {
+      "audio": "videoplayback.1772756673423.publer.com.mp3",
+      "audioUI": "/api/view?filename=videoplayback.1772756673423.publer.com.mp3&type=input&subfolder=&rand=0.43985507923162204"
+    },
+    "class_type": "LoadAudio",
+    "_meta": {
+      "title": "Load Audio"
+    }
+  },
+  "16": {
+    "inputs": {
+      "audioUI": "",
+      "audio": [
+        "44",
+        0
+      ]
+    },
+    "class_type": "PreviewAudio",
+    "_meta": {
+      "title": "Preview Audio"
+    }
+  },
+  "44": {
+    "inputs": {
+      "text": "ज़रूरी नहीं कि जिन्हें हम प्यार करते हैं वो भी हमें प्यार करें, तकलीफ तो होती है पर हम कुछ कर नहीं सकते। मुझे पता है जब आप किसी से प्यार करें और वो आपसे न करे तो कैसा लगता है, तकलीफ होती है पर आप ज़बरदस्ती किसी की पसंद नहीं बन सकते। प्यार का मतलब ये नहीं कि आप उनके लिए चाँद-तारे तोड़ लाएं, ये सिर्फ किस्मत की बात है। किसी-किसी को तो उनका प्यार आसानी से मिल जाता है पर हर कोई इतना लकी नहीं होता। एक दिन तुम्हें ऐसा इंसान ज़रूर मिलेगा जो तुम्हें पसंद करेगा, यार दुनिया में 700 करोड़ लोग हैं कोई न कोई तो होगा जो तुम्हारे लिए भी चाँद पे चढ़ जाए। लेकिन आज अगर तुमने उम्मीद छोड़ दी तो तुम उसे हमेशा के लिए खो दोगे।",
+      "model": "VibeVoice-Large",
+      "attention_type": "auto",
+      "quantize_llm": "full precision",
+      "free_memory_after_generate": true,
+      "diffusion_steps": 20,
+      "seed": 42,
+      "cfg_scale": 1.3,
+      "use_sampling": false,
+      "temperature": 0.95,
+      "top_p": 0.95,
+      "max_words_per_chunk": 250,
+      "voice_speed_factor": 1,
+      "voice_to_clone": [
+        "15",
+        0
+      ]
+    },
+    "class_type": "VibeVoiceSingleSpeakerNode",
+    "_meta": {
+      "title": "VibeVoice Single Speaker"
+    }
+  }
+}
